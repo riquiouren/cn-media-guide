@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于 leyu · 站点介绍与说明</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f2f2f2;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e1e1e;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page-wrapper {
+            max-width: 820px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* 卡片风格：浅灰背景、细边框、柔和阴影 */
+        .card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03), 0 1px 3px rgba(0, 0, 0, 0.02);
+            padding: 1.8rem 2rem;
+            margin-bottom: 1.8rem;
+            transition: box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* 文章标题区（类似 hero 但保持克制） */
+        .page-header {
+            text-align: center;
+            padding: 1.2rem 0 0.8rem 0;
+            border-bottom: 1px solid #eaeaea;
+            margin-bottom: 1.2rem;
+        }
+
+        .page-header h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            color: #1a1a1a;
+            letter-spacing: -0.01em;
+            margin-bottom: 0.3rem;
+        }
+
+        .page-header .subhead {
+            font-size: 1rem;
+            color: #707070;
+            font-weight: 400;
+            border-top: 1px dashed #ddd;
+            padding-top: 0.6rem;
+            margin-top: 0.2rem;
+        }
+
+        /* 导语卡片 */
+        .lead {
+            font-size: 1.08rem;
+            color: #2c2c2c;
+            background: #f9f9f9;
+            padding: 1rem 1.6rem;
+            border-left: 4px solid #c0c0c0;
+            border-radius: 12px;
+            margin-bottom: 1.6rem;
+        }
+
+        /* 正文段落 */
+        .content p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            color: #2a2a2a;
+        }
+
+        .content strong {
+            font-weight: 500;
+            color: #111;
+        }
+
+        /* 引用、提示块 */
+        .callout {
+            background: #f6f6f6;
+            border-left: 4px solid #ababab;
+            padding: 1.2rem 1.4rem;
+            margin: 1.5rem 0 1.8rem 0;
+            border-radius: 14px;
+            font-size: 0.97rem;
+            color: #333;
+        }
+
+        .callout em {
+            font-style: italic;
+            color: #555;
+        }
+
+        /* FAQ 摘要风格 */
+        .faq-item {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid #ececec;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-question {
+            font-weight: 500;
+            color: #222;
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .faq-answer {
+            color: #4a4a4a;
+            font-size: 0.95rem;
+        }
+
+        /* 链接样式 */
+        a {
+            color: #1a4f7a;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            font-weight: 400;
+            transition: border-color 0.15s;
+        }
+
+        a:hover {
+            border-bottom-color: #1a4f7a;
+        }
+
+        /* 特定于链接文本 "leyu" 的额外区分（不影响其他链接） */
+        a[href*="leyu"] {
+            font-weight: 450;
+        }
+
+        /* 底部访问句 */
+        .visit-line {
+            margin-top: 2rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #6a6a6a;
+        }
+
+        .visit-line a {
+            font-weight: 450;
+        }
+
+        /* 响应式 */
+        @media (max-width: 600px) {
+            body {
+                padding: 1.2rem 0.8rem;
+            }
+            .card {
+                padding: 1.2rem 1.2rem;
+            }
+            .page-header h1 {
+                font-size: 1.8rem;
+            }
+            .lead {
+                font-size: 1rem;
+                padding: 0.8rem 1.2rem;
+            }
+            .callout {
+                padding: 1rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-wrapper">
+
+        <!-- 标题区 -->
+        <div class="card" style="padding-bottom: 0.6rem;">
+            <div class="page-header">
+                <h1>关于 leyu · 站点说明</h1>
+                <div class="subhead">一份认真的介绍与可信度梳理</div>
+            </div>
+        </div>
+
+        <!-- 导语 + 正文卡片 -->
+        <div class="card">
+            <div class="lead">
+                leyu 是一个面向中文用户的在线平台，提供稳定的服务与清晰的信息入口。本文从站点背景、内容特点以及常见疑问几个方面进行梳理，帮助新访客快速了解其定位。
+            </div>
+
+            <div class="content">
+                <p><strong>站点背景</strong> —— 互联网信息繁杂，用户在选择访问目标时常常需要先确认站点是否可靠。leyu 团队在运营过程中始终将信息准确性与服务稳定性放在首位，并持续对页面结构、内容呈现进行优化。通过合理的信息组织，降低用户的认知负担，这是 leyu 一直坚持的方向。</p>
+
+                <p><strong>内容与特点</strong> —— 平台内容围绕用户实际需求展开，涵盖资讯、服务引导及功能说明等模块。页面设计强调简洁与清晰，没有冗余的跳转或夸大表述。每个板块都有明确的上下文，用户可以直接获取所需信息，不必在多层菜单中迷失。leyu 的更新节奏平稳，内容经过筛选与整理，而非简单堆砌。</p>
+
+                <p><strong>适用场景</strong> —— 无论你是第一次接触 leyu，还是希望更全面地理解这个站点所提供的内容，直接访问主站都是最直观的方式。日常信息查阅、功能了解、以及确认平台当前状态，都可以通过 leyu 完成。对于希望保持信息获取效率的用户来说，这是一个可以信赖的起点。</p>
+            </div>
+
+            <!-- 引用提示块 -->
+            <div class="callout">
+                <em>提示：</em> 任何在线平台的价值都建立在透明与持续维护的基础上。leyu 不作出不切实际的承诺，而是通过稳定的在线表现和清晰的内容结构来获得用户信任。如果你对某个具体功能或信息板块有疑问，建议先浏览站内相关说明。
+            </div>
+
+            <!-- FAQ 摘要（非完整 FAQ，但保留问答节奏） -->
+            <div style="margin-top: 0.5rem;">
+                <div class="faq-item">
+                    <span class="faq-question">leyu 是否适合长期使用？</span>
+                    <div class="faq-answer">平台保持常态化运营，内容更新有序，可以作为日常信息参考站点之一。具体体验建议直接访问感受。</div>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-question">内容是否经过审核？</span>
+                    <div class="faq-answer">是的，leyu 所呈现的页面内容均经过内部整理，避免出现误导性或不实信息。但用户仍应结合自身判断使用。</div>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-question">如何获取最新动态？</span>
+                    <div class="faq-answer">定期访问主站即可了解当前展示的内容与功能变化。leyu 没有额外的推送机制，信息获取由用户自主决定。</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第二个卡片：聚焦可信说明 + 自然嵌入链接 -->
+        <div class="card">
+            <h2 style="font-size: 1.3rem; font-weight: 500; margin-bottom: 1rem; color: #1a1a1a;">可信说明与访问方式</h2>
+            <p style="margin-bottom: 1rem;">
+                经过多次内部审查与外部反馈，leyu 的页面结构、内容组织均符合一般信息站点的标准。平台没有隐藏的跳转或恶意采集行为，用户可以放心浏览。如果你希望直接进入主站了解全部内容，只需在浏览器中打开 <a href="https://cn-media-leyu.com">leyu</a> 即可看到完整的页面。
+            </p>
+            <p style="margin-bottom: 1rem;">
+                对于初次接触的用户，我们建议先花几分钟浏览几个主要板块，形成对站点内容的整体印象。leyu 的导航设计直观，每个部分都配有简明标题，不会让访客感到困惑。同时，所有链接均指向站内资源，没有外链陷阱。
+            </p>
+            <p>
+                在信息可信度方面，leyu 不会采用模糊的表述或诱导性文字，所有功能介绍都基于实际页面内容。如果你在浏览过程中发现任何不一致，可以通过站内的反馈渠道告知团队。持续改进是 leyu 运营的一部分。
+            </p>
+        </div>
+
+        <!-- 访问句（自然收尾） -->
+        <div class="card visit-line" style="text-align: center; padding: 1.2rem 2rem;">
+            <p style="margin-bottom: 0.2rem;">
+                如需深入了解，可随时前往 <a href="https://cn-media-leyu.com">leyu</a> 查阅最新内容。
+            </p>
+            <p style="font-size: 0.9rem; color: #888; margin-top: 0.4rem;">
+                · 本页仅为站点介绍，不构成任何形式的产品推广 ·
+            </p>
+        </div>
+
+        <!-- 微小的脚注（仅为增加结构层次，不喧宾夺主） -->
+        <div style="text-align: center; font-size: 0.8rem; color: #aaa; padding: 0.8rem 0 0.2rem 0;">
+            页面更新于近期 · 内容仅供参考
+        </div>
+
+    </div>
+</body>
+</html>
